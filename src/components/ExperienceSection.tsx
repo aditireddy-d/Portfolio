@@ -59,26 +59,16 @@ const ExperienceSection = () => {
       ],
     },
     {
-      title: "Data Analyst",
+      title: "Data Engineer",
       company: "StandardWings Technologies Pvt. Ltd.",
-      period: "August 2023 – August 2024",
+      period: "January 2023 – August 2024",
       location: "Nashik, India",
       logo: getImagePath("/standardwings-logo.png"),
       achievements: [
-        "Extracted, cleaned and integrated multi-source data (GPS, sensor, Salesforce CRM, SAP, Excel) from 120+ vehicles into AWS S3 using SQL and Python, enabling Power BI fleet analysis that identified 37% fuel cost reduction opportunities.",
-        "Collaborated with cross-functional teams throughout the project lifecycle to define 21 key KPIs aligned with business objectives.",
-      ],
-    },
-    {
-      title: "Machine Learning Intern",
-      company: "Cloud4C",
-      period: "June 2023 – July 2023",
-      location: "Hyderabad, India",
-      logo: getImagePath("/cloud4c-logo.png"),
-      achievements: [
-        "Achieved over 90% accuracy in a sentiment analysis model using BERT to analyze customer feedback.",
-        "Performed large-scale text analysis on customer feedback using Databricks with PySpark for data processing.",
-        "Identified top 5 recurring customer concerns using unsupervised learning (K-Means clustering) on BERT embeddings.",
+        "Led a zero-downtime data migration from SAP and legacy systems to AWS using S3, Lambda and RDS, integrating GPS and telemetry data from 120+ vehicles with 99.2% record matching through data validation.",
+        "Engineered real-time ETL pipelines using Python and AWS to process GPS and sensor data for automated dispatch, reducing missed collections by 18% and improving route efficiency by 15%.",
+        "Deployed Python-based anomaly detection models on AWS sensor data for predictive maintenance, saving $400K annually in repair costs and reducing incident discovery time by 72%.",
+        "Developed a Snowflake data layer supporting self-service Power BI dashboards and standardized 21 business KPIs across four teams, eliminating 20-minute routing bottlenecks.",
       ],
     },
   ];
