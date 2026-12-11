@@ -16,15 +16,15 @@ const HeroSection = () => {
           <div className="space-y-5">
             <h1 className="portfolio-title">Aditi Reddy Doma</h1>
             <p className="max-w-xl text-lg font-medium leading-relaxed text-[#374151] md:text-xl">
-              I&apos;m an AI Engineer building AI agents at Johnson Controls, winner of the company-wide innovation
-              challenge among 150+ interns, finishing my M.S. in Data Science at RIT (Dec 2026), and open to full-time
-              roles.
+              Artificial Intelligence and Data Engineer with 2+ years of experience, looking for a full-time role.
             </p>
           </div>
 
           <p className="max-w-xl text-base leading-7 text-[#5b6472]">
-            I build ETL pipelines and data analysis projects that turn raw data into insights. I build AI systems end to
-            end, from the data pipelines underneath to the LLM applications on top.
+            Experience across Generative AI, Machine Learning, Data Engineering, and Analytics. Skilled in developing
+            agentic AI applications, RAG pipelines, ML models, and scalable ETL pipelines using Python, SQL, LangChain,
+            LangGraph, Snowflake, Databricks, AWS, and Azure. Winner of the Johnson Controls Summer Innovation Challenge
+            among 150+ North American interns.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">

@@ -16,12 +16,12 @@ const ExperienceSection = () => {
       label: "Current role",
       title: "Artificial Intelligence Engineer Intern",
       company: "Johnson Controls",
-      period: "August 2026 – Present",
+      period: "August 2026 – December 2026",
       location: "Sunnyvale, California",
       logo: getImagePath("/johnson-controls-logo.png"),
       achievements: [
-        "Developing the Control Spec Assistant, an AI agent using hybrid RAG (BGE-large + BM25, Qdrant) and GPT-5.1 to deliver instant, cited spec answers, targeting 157 hrs/week that 18 controls engineers spend manually searching documents.",
-        "Architecting Agent Q, an agentic AI chatbot that converts engineers' natural-language questions into SQL over the Snowflake chiller sensor database, delivering instant performance insights without writing code, accelerated with Claude Code.",
+        "Saved 157 hours/week across 18 controls engineers by developing Control Spec Assistant, an AI-powered document retrieval assistant using LangChain, GPT-5.1, hybrid RAG (BGE-large, BM25, Qdrant), FastAPI and Docker.",
+        "Enabled real-time equipment performance analytics for non-technical manufacturing teams by deploying Agent Q, an Agentic AI chatbot that translates natural language into SQL queries, leveraging Snowflake to reduce query turnaround times.",
       ],
     },
     {
@@ -31,31 +31,20 @@ const ExperienceSection = () => {
       location: "York, Pennsylvania",
       logo: getImagePath("/johnson-controls-logo.png"),
       achievements: [
-        "Built an ETL pipeline from Microsoft Fabric to Snowflake using KQL and Python, centralizing 17M+ chiller sensor records.",
-        "Defined 15+ equipment health KPIs and built Tableau dashboards for cross-functional teams to monitor equipment reliability.",
-        "Won the Johnson Controls Summer Innovation Challenge among 150+ North American interns with an AI-powered Predictive Sales Optimization Engine recommending bid strategies from historical win/loss data.",
+        "Centralized 17M+ chiller sensor records for downstream analytics by building a Python and KQL based ETL pipeline integrating Microsoft Fabric with Snowflake.",
+        "Streamlined equipment reliability monitoring through 15+ health KPIs and interactive Tableau dashboards.",
       ],
     },
     {
-      title: "Data Science Research Assistant",
+      title: "Graduate Research Assistant",
       company: "iCitizen",
-      period: "May 2025 – Present",
+      period: "May 2025 – December 2026",
       location: "Rochester, New York",
       logo: getImagePath("/icitizen-logo.png"),
       achievements: [
         "Web scraped and analyzed 500K+ unstructured congressional profiles from Congress.gov and Bioguide websites using APIs, transforming unstructured data into structured datasets stored in AWS DynamoDB for real-time updates.",
-        "Designed a dynamic U.S. map using D3.js, visualizing senators, their sponsored bills and co-sponsors by state.",
-        "Increased user engagement by 27.2% on the iCitizen app by building a GraphRAG chatbot on Neo4j, reducing hallucinations.",
-      ],
-    },
-    {
-      title: "Graduate Teaching Assistant",
-      company: "Rochester Institute of Technology",
-      period: "May 2025 – May 2026",
-      location: "Rochester, New York",
-      logo: getImagePath("/rit-logo.png"),
-      achievements: [
-        "Guided 200 undergraduates in database systems and SQL through labs focused on query writing and relational data modeling.",
+        "Performed graph-based network analysis of congressional relationships, bill sponsorships and co-sponsorship patterns by building a knowledge graph in Amazon Neptune and interactive D3.js visualizations.",
+        "Increased user engagement by 27.2% on the iCitizen app by developing a GraphRAG chatbot and Model Context Protocol (MCP), reducing LLM hallucinations through knowledge graph retrieval.",
       ],
     },
     {
@@ -66,9 +55,9 @@ const ExperienceSection = () => {
       logo: getImagePath("/standardwings-logo.png"),
       achievements: [
         "Led a zero-downtime data migration from SAP and legacy systems to AWS using S3, Lambda and RDS, integrating GPS and telemetry data from 120+ vehicles with 99.2% record matching through data validation.",
-        "Engineered real-time ETL pipelines using Python and AWS to process GPS and sensor data for automated dispatch, reducing missed collections by 18% and improving route efficiency by 15%.",
-        "Deployed Python-based anomaly detection models on AWS sensor data for predictive maintenance, saving $400K annually in repair costs and reducing incident discovery time by 72%.",
-        "Developed a Snowflake data layer supporting self-service Power BI dashboards and standardized 21 business KPIs across four teams, eliminating 20-minute routing bottlenecks.",
+        "Reduced missed collections by 18% and improved route efficiency by 15% by engineering real-time ETL pipelines using Python and AWS for automated dispatch.",
+        "Saved $400K annually in repair costs and reduced incident discovery time by 72% by deploying Python-based anomaly detection models on AWS for predictive maintenance.",
+        "Eliminated 20 minute routing bottlenecks by developing a Snowflake data layer and self-service Power BI dashboards, standardizing 21 business KPIs across four teams.",
       ],
     },
   ];

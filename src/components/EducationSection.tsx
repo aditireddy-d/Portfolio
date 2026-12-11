@@ -32,28 +32,28 @@ const EducationSection = () => {
 
   const toolkit = [
     {
-      category: "Programming languages",
-      items: "Python, Java, R, SQL",
-    },
-    {
-      category: "Cloud platforms",
-      items: "AWS, Azure, Snowflake, Databricks, Kafka, Microsoft Fabric",
+      category: "Languages",
+      items: "Python (Pandas, NumPy), SQL (CTEs, Window Functions, Query Optimization), Java, R",
     },
     {
       category: "Data engineering",
-      items: "ETL, CDC, Data Pipelines, Apache Airflow, PySpark, SQL/NoSQL Databases",
+      items: "ETL/ELT, Apache Airflow, Spark (PySpark), Kafka, CDC, Batch & Real-Time Processing",
     },
     {
-      category: "BI & analytics",
-      items: "Tableau, Power BI, Looker, Google Analytics, Streamlit",
+      category: "Cloud & databases",
+      items: "AWS (S3, Lambda, RDS, EC2), Azure, Snowflake, Databricks, Microsoft Fabric, SQL/NoSQL",
     },
     {
-      category: "ML & AI",
-      items: "TensorFlow, PyTorch, Scikit-Learn, BERT, LLMs, RAG, HuggingFace, CLIP, FAISS, YOLOv8, MediaPipe, OpenCV",
+      category: "AI & ML",
+      items: "Generative AI, LLMs, Agentic AI, LangChain, RAG, GraphRAG, NLP, PyTorch, TensorFlow, Scikit-Learn, FAISS",
     },
     {
-      category: "Tools & technologies",
-      items: "Git, KQL, Docker, Jupyter",
+      category: "Data modeling & analytics",
+      items: "Data Modeling, Data Validation, Data Quality, Statistical Analysis, Tableau, Power BI, Looker",
+    },
+    {
+      category: "Software engineering",
+      items: "FastAPI, REST APIs, Git, GitHub, Docker, Streamlit, Flask",
     },
   ];
 
